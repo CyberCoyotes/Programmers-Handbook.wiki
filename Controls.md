@@ -2,7 +2,7 @@
 We are creating this section of the handbook to our FTC team coaches, students and high school programmers learn more about programming and controls in the FRC setting.
 
 ## Motion Profiling
-* [Motion Profiling - wiki)(https://github.com/CyberCoyotes/Handbook/wiki/Motion-Profiling) page
+* [Motion Profiling - wiki](https://github.com/CyberCoyotes/Handbook/wiki/Motion-Profiling) page
 * [Telemetry docs](https://docs.wpilib.org/en/stable/docs/software/telemetry/index.html)
 
 ## Pixy2
