@@ -14,4 +14,4 @@ Cyber Coyotes Handbook
 ## Telemetry
 
 ## Examples
-Enginerds Skills Bot
+_See_ [2021 Enginerds Skills Bot](/2021 Enginerds Skills Bot)
