@@ -9,8 +9,3 @@ Cyber Coyotes Handbook
 
 # Controls Team
 See the [Controls](wiki/Controls) page for more
-
-
-## Telemetry
-
-## Examples
