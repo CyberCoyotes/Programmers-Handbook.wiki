@@ -1,1 +1,0 @@
-Read up on [Telemetry](https://docs.wpilib.org/en/stable/docs/software/telemetry/index.html)
