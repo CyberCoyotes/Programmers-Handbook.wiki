@@ -2,7 +2,13 @@
 We are creating this section of the handbook to our FTC team coaches, students and high school programmers learn more about programming and controls in the FRC setting.
 
 * [Telemetry docs](https://docs.wpilib.org/en/stable/docs/software/telemetry/index.html)
-* [PathPlanner](https://github.com/RDc12Programming/PathPlanner) github
+
+## PathPlanner
+* [RDc12 - PathPlanner](https://github.com/RDc12Programming/PathPlanner) github
+* [Introducing PathPlanner 2.0 - ChiefDelphi](https://www.chiefdelphi.com/t/introducing-pathplanner-2-0/397629)
+
+
+## Examples
 * _See_ [Examples](https://github.com/CyberCoyotes/Handbook/wiki/Examples)
 
 ## FTC Websites
