@@ -1,1 +1,17 @@
-Welcome to the CyberCoyotesHandbook wiki!
+Cyber Coyotes Handbook
+# Expectations
+
+## Offseason
+
+## Build Season
+
+# Build Team
+
+# Controls Team
+
+
+
+## Telemetry
+
+## Examples
+Enginerds Skills Bot
