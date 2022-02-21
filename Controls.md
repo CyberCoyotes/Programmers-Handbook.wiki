@@ -6,7 +6,10 @@ We are creating this section of the handbook to our FTC team coaches, students a
 * [Telemetry docs](https://docs.wpilib.org/en/stable/docs/software/telemetry/index.html)
 
 ## Pixy2
-[Pixy2 - wiki](https://github.com/CyberCoyotes/Handbook/wiki/Pixy2) page
+1. [Pixy2 - wiki](https://github.com/CyberCoyotes/Handbook/wiki/Pixy2) page
+2. Theory [Ball Tracking Graph - Enginerds](https://github.com/Team2337/2020-Perpetual-Supercharger/wiki/Ball-Tracking-Graph)
+3. [Subsystems - 2021 Skills Bot](https://github.com/Team2337/2021-Skills-Bot/tree/main/src/main/java/frc/robot/subsystems)
+3. [Vision Subsystem](https://github.com/Team2337/2020-Perpetual-Supercharger/wiki/Vision)
 
 ## PathPlanner
 * [RDc12 - PathPlanner](https://github.com/RDc12Programming/PathPlanner) github
