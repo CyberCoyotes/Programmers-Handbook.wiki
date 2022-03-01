@@ -9,3 +9,5 @@ A lot of helping examples of command based Commands and Subsystems, button assig
 
 [Sean Sun - FRC 0 to Autonomous](https://www.youtube.com/channel/UCmJAoN-yI6AJDv7JJ3372yg)
 Helpful tutorials with video and code examples
+
+[Creating and Following a Trajectory](https://docs.wpilib.org/en/stable/docs/software/pathplanning/trajectory-tutorial/creating-following-trajectory.html)
