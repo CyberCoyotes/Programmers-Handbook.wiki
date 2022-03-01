@@ -7,5 +7,5 @@ These are our own examples of current and past projects. It should be noted that
 [Enginerds 2021 Skills Bot](https://github.com/Team2337/2021-Skills-Bot/tree/main/src/main/java/frc/robot)
 A lot of helping examples of command based Commands and Subsystems, button assignments, etc from a successful FRC team
 
-SeanSun
+[Sean Sun - FRC 0 to Autonomous](https://www.youtube.com/channel/UCmJAoN-yI6AJDv7JJ3372yg)
 Helpful tutorials with video and code examples
