@@ -25,3 +25,7 @@ We are creating this section of the handbook to our FTC team coaches, students a
 ## FTC Websites
 These are some websites that we've found helpful
 * https://gm0.org/en/latest/index.html
+
+## Power Distribution Hub
+* (REV - Power Distribution Hub Overview)[https://docs.revrobotics.com/rev-11-1850/]
+* (WPI - Create a PDH Object)[https://docs.wpilib.org/en/stable/docs/software/can-devices/power-distribution-module.html?highlight=power%20distrubution]
