@@ -1,7 +1,7 @@
 ## Limelight Resources
 * [Limelight - Docs](https://docs.limelightvision.io/en/latest/).
 * [Limelight - Chief Delphi](https://www.chiefdelphi.com/t/limelight-2022-0-3-update/400306).
-# [Basic Vision in FRC Programming - Broward Botcats](https://youtu.be/hk8yAgDogPE).
+* [Basic Vision in FRC Programming - Broward Botcats](https://youtu.be/hk8yAgDogPE).
 
 Part 1. Thresholding
 * Start with Hue
