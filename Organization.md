@@ -21,6 +21,8 @@ Testing circuits for voltage and amps
 Charging, periodic testing, and rotation of batteries
 
 ### Design Team
-CAD (Fusion360 or )
+Predominate CAD software used is [OnShape](https://www.onshape.com/en/). Fusion 360 has been used in the past and also used in higher level education.
 
 ### Media Team
+
+### Awards Team
