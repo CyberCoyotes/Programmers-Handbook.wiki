@@ -26,3 +26,27 @@ Predominate CAD software used is [OnShape](https://www.onshape.com/en/). Fusion 
 ### Media Team
 
 ### Awards Team
+
+## Controls Team
+We are are a JAVA based team
+[FIRST Robotics Competition documentation](https://docs.wpilib.org/en/stable/) 
+See also our [FRC Programmer's Guide](https://drive.google.com/open?id=1v9sIQtPMQv8u0LGnApJ6ncwJRa5pz8h7aXgLoGnh7lw)
+
+Business Team *
+Budgeting and marketing. The captain for this team is also the business manager. 
+Social Media: Facebook, Twitter, Instagram, Google+ (?)
+Website
+Newsletters
+Budget
+Awards
+Sponsors - current and potential
+Analysis other team resources
+
+## Safety Team
+
+
+Spirit *
+You 
+Scouting Team *
+Collect and enter data related to competition.
+
