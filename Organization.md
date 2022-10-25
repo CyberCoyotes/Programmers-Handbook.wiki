@@ -8,7 +8,9 @@ The team leadership includes an elected board and teams of responsibilities
 Each of the following teams will include a captain. Captains are responsible for their team completing their tasks, maintaining focus, attendance, and educating new members.
 
 ### Build Team
-The build team is more than just cutting parts and putting them together. With our current team size, if you are interested in building the robot you should be familiar with all subgroups: electrical, pneumatics, and fabrication. The builders of the team. You will be able to operate machines and tools safely, measure and cut accurate parts.
+The build team is more than just cutting parts and putting them together. With our current team size, if you are interested in building the robot you should be familiar with all subgroups: electrical, pneumatics, and fabrication. The builders of the team. You will be able to operate machines and tools safely, measure and cut accurate parts. You will able to plumb pneumatic systems in robot and explain/understand: 
+Single and double solenoids Requirements for working air pressure and max air pressure
+role Student will have a working knowledge of pneumatic systems including
 
 ### Electrical Team
 You will be able to wire the robot according to the regulations and be able to explain/understand:
@@ -18,11 +20,7 @@ Basic circuits; positive and negative leads, grounds, fuses, load, amperage, vol
 Testing circuits for voltage and amps
 Charging, periodic testing, and rotation of batteries
 
-### Pneumatics
-You will able to plumb pneumatic systems in robot and explain/understand: 
-Single and double solenoids
-Requirements for working air pressure and max air pressure
-role Student will have a working knowledge of pneumatic systems including
-
 ### Design Team
 CAD (Fusion360 or )
+
+### Media Team
