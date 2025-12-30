@@ -1,4 +1,3 @@
-# **Guide: Software Installation & Setup**
 
 ## **Introduction**
 
